@@ -20,5 +20,9 @@ The proposed NMPC is employed via both MATLAB (R2018 Linux) and c++14 (gcc/g++ >
 4. Test YALMIP: run the following command in MATLAB command window, check available optimization tools among lists
 > yalmiptest
 
-* Simulation Results via c++ (IPOPT, cppAD, matplotlibcpp)
-> Dependencies For C++ Implementation
+* **Simulation Results via c++ (IPOPT, cppAD, matplotlibcpp)**
+
+Dependencies For C++ Implementation
+1. cmake >= 3.5 (Please change CMakeList.txt file for other cmake releases)
+2. gcc/g++ >= 9.3.0 (other releases can be tried!)
+3. Ipopt and CppAD: Please refer to this document, https://github.com/udacity/CarND-MPC-Project/blob/master/install_Ipopt_CppAD.md, for installation instructions.
