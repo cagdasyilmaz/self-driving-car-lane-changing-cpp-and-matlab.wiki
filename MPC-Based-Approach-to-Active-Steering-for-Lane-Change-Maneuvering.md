@@ -28,3 +28,7 @@ _Dependencies For C++ Implementation_
 3. Ipopt and CppAD: Please refer to this document, https://github.com/udacity/CarND-MPC-Project/blob/master/install_Ipopt_CppAD.md, for installation instructions.
 4. Eigen Library, http://eigen.tuxfamily.org/index.php?title=Main_Page, This is already part of the source codes
 
+_Basic Build Instructions_
+1. Make a build directory: **mkdir build && cd build**
+2. Compile: **cmake .. && make**
+3. Run it: **./active steering mpc**
