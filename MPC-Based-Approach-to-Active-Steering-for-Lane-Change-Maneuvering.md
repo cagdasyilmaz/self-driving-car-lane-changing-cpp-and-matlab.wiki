@@ -10,11 +10,11 @@ The proposed NMPC is employed via both MATLAB (R2018 Linux) and c++14 (gcc/g++ >
 1. Find a suitable folder for yalmip installation and create a folder, go to the folder in the MATLAB command window
 2. Download YALMIP from website: https://yalmip.github.io/download/ and copy this .zip file to the folder above
 3. Copy and past the following 3 lines MATLAB command window
->> unzip('YALMIP-master.zip','yalmip')
->> addpath(genpath([pwd filesep 'yalmip']));
->> savepath
+> unzip('YALMIP-master.zip','yalmip')
+> addpath(genpath([pwd filesep 'yalmip']));
+> savepath
 4. Test YALMIP: run the following command in MATLAB command window, check available optimization tools among lists
->> yalmiptest
+> yalmiptest
 
 * Simulation Results via c++ (IPOPT, cppAD, matplotlibcpp)
-
+> Dependencies For C++ Implementation
