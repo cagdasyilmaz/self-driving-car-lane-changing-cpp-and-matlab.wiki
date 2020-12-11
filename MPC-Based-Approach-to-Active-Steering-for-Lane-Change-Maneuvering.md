@@ -6,7 +6,7 @@ The proposed NMPC is employed via both MATLAB (R2018 Linux) and c++14 (gcc/g++ >
 
 # Dependencies
 
-* Simulation via MATLAB & YALMIP (For this simulation MATLAB should be installed on your computer!)
+* **Simulation via MATLAB & YALMIP (For this simulation MATLAB should be installed on your computer!)**
 1. Find a suitable folder for yalmip installation and create a folder, go to the folder in the MATLAB command window
 2. Download YALMIP from website: https://yalmip.github.io/download/ and copy this .zip file to the folder above
 3. Copy and past the following 3 lines MATLAB command window
